@@ -1,1 +1,1 @@
-https://mudassir33322.github.io/Genuity-Web./
+https://mudassir33322.github.io/web./
